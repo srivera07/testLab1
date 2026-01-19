@@ -1,0 +1,14 @@
+/Users/sam/VSC/bin/Debug/net10.0/VSC
+/Users/sam/VSC/bin/Debug/net10.0/VSC.deps.json
+/Users/sam/VSC/bin/Debug/net10.0/VSC.runtimeconfig.json
+/Users/sam/VSC/bin/Debug/net10.0/VSC.dll
+/Users/sam/VSC/bin/Debug/net10.0/VSC.pdb
+/Users/sam/VSC/obj/Debug/net10.0/VSC.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sam/VSC/obj/Debug/net10.0/VSC.AssemblyInfoInputs.cache
+/Users/sam/VSC/obj/Debug/net10.0/VSC.AssemblyInfo.cs
+/Users/sam/VSC/obj/Debug/net10.0/VSC.csproj.CoreCompileInputs.cache
+/Users/sam/VSC/obj/Debug/net10.0/VSC.dll
+/Users/sam/VSC/obj/Debug/net10.0/refint/VSC.dll
+/Users/sam/VSC/obj/Debug/net10.0/VSC.pdb
+/Users/sam/VSC/obj/Debug/net10.0/VSC.genruntimeconfig.cache
+/Users/sam/VSC/obj/Debug/net10.0/ref/VSC.dll
